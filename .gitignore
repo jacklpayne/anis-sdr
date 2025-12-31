@@ -1,0 +1,46 @@
+# ---- build artifacts ----
+build/
+build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# ---- GNU Radio / gr_modtool ----
+*.pyc
+__pycache__/
+*.pyo
+
+# ---- Python virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- compiled objects / libraries ----
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+
+# ---- generated test outputs ----
+*.log
+*.tmp
+*.dat
+
+# ---- large IQ ----
+*.wav

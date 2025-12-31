@@ -1,0 +1,40 @@
+id: anis_adaptive_notch_filter
+label: Adaptive Notch Filter
+category: '[anis]'
+
+templates:
+  imports: from gnuradio import anis
+  make: anis.adaptive_notch_filter(${sample_rate_hz}, ${threshold_multiplier}, ${notch_bw_hz}, ${max_notches})
+
+parameters:
+- id: sample_rate_hz
+  label: Sample Rate (Hz)
+  dtype: real
+  default: '32000'
+
+- id: threshold_multiplier
+  label: Threshold Multiplier
+  dtype: real
+  default: '20'
+
+- id: notch_bw_hz
+  label: Notch Bandwidth (Hz)
+  dtype: real
+  default: '5'
+
+- id: max_notches
+  label: Max Notches
+  dtype: int
+  default: '8'
+
+inputs:
+- label: in
+  domain: stream
+  dtype: complex
+
+outputs:
+- label: out
+  domain: stream
+  dtype: complex
+
+file_format: 1

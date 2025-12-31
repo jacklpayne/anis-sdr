@@ -1,0 +1,51 @@
+id: interference_source
+label: Interference Source
+category: '[GRC Hier Blocks]'
+
+parameters:
+- id: amp
+  label: Amplitude (dB)
+  dtype: real
+  default: 1.0
+- id: center_freq
+  label: Center Frequency (Hz)
+  dtype: real
+  default: 0.0
+- id: drift_range
+  label: Drift Range (Hz)
+  dtype: real
+  default: 50.0
+- id: drift_vel
+  label: Drift Velocity (Hz/s)
+  dtype: real
+  default: 0.0
+- id: samp_rate
+  label: Sample Rate
+  dtype: real
+  default: 32000
+
+inputs: []
+
+outputs:
+- label: out
+  dtype: complex
+  vlen: 1
+
+templates:
+  imports: from interference_source import interference_source
+  make: >
+    interference_source(
+      amp=${amp},
+      center_freq=${center_freq},
+      drift_range=${drift_range},
+      drift_vel=${drift_vel},
+      samp_rate=${samp_rate}
+    )
+  callbacks:
+  - set_amp(${amp})
+  - set_center_freq(${center_freq})
+  - set_drift_range(${drift_range})
+  - set_drift_vel(${drift_vel})
+  - set_samp_rate(${samp_rate})
+
+file_format: 1
