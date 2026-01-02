@@ -7,7 +7,7 @@ An adaptive multi-notch IIR filter implemented as a GNURadio C++ OOT module. Thi
 * **Power Recovery Analyzer** embedded Python block that compares original, polluted, and filtered test signals to measure the error percentage removed by the adaptive filter
 * **Test harnesses** implemented as flowgraphs that allow injection of complex drifting interference combinations into white noise, distress signal satellite capture, and EEG signal data while computing the power recovery of the filter tuned to each case
 
-**Coming soon**: technical blog post overview
+**Blog post**: http://jackpayne.space/projects/anis-sdr/
 ## Test Harnesses 
 ### White Noise Test
 ![White Noise Test](images/noisetest.gif)
